@@ -1,0 +1,7 @@
+name: my-action-1
+description: Prints "Hello world!"
+runs:
+  using: composite
+  steps:
+    - run: echo "Hello world!"
+      shell: bash
